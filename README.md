@@ -25,7 +25,9 @@ Hang a watch from the top of your screen and give it a swing. For a smaller foot
 3. To unlock all 54 watches, sign in with Google or GitHub, or use an email code. After activation, the collection works offline in the same Windows profile.
 
 **Requirements** · Windows 11 x64 · Direct3D 11 with Shader Model 5.0<br>
-**App language** · Russian
+**Languages** · English, Russian, Hindi, German, French, Spanish, Portuguese, Simplified Chinese, Japanese and Korean.
+
+HangingDX follows your Windows display language by default and uses English if it isn't supported. Choose a language in the startup window or right-click the watch and select **Language**. Your choice is saved on this PC. Select **Automatic** to follow Windows again.
 
 ## Controls
 
