@@ -1,74 +1,67 @@
 <h1 align="center">HangingDX</h1>
 <p align="center">
-  <strong>Подвесные 3D-часы для Windows 11</strong><br>
-  54 модели · 14 брендов · Два режима отображения
+  <strong>Interactive 3D watches for your Windows 11 desktop</strong><br>
+  54 watches · 14 brands · Two display modes
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArteMyasnik/HangingDX-Releases/releases/latest/download/HangingDX.zip"><img src="media/download.svg" width="270" alt="Скачать HangingDX.zip для Windows 11 x64"></a>
+  <a href="https://github.com/ArteMyasnik/HangingDX-Releases/releases/latest/download/HangingDX.zip"><img src="media/download.svg" width="270" alt="Download HangingDX.zip for Windows 11 x64"></a>
 </p>
 
 <p align="center">
-  <a href="#коллекция">Коллекция</a> · <a href="#первый-запуск">Первый запуск</a> · <a href="https://github.com/ArteMyasnik/HangingDX-Releases/releases">Все версии и SHA-256</a> · <a href="https://t.me/moonkn1ght2">Автор в Telegram</a>
+  <a href="#quick-start">Quick start</a> · <a href="#controls">Controls</a> · <a href="#collection">Collection</a> · <a href="https://github.com/ArteMyasnik/HangingDX-Releases/releases">Releases</a>
 </p>
 
-![Calatrava, Datejust 41 и 5270P раскрываются от верхнего края, раскачиваются и сворачиваются](media/intro.gif)
+![A Calatrava, Datejust 41 and 5270P unfold, swing and fold back up](media/intro.gif)
 
-<p align="center"><sub>Три модели показаны вместе для сравнения. На рабочем столе отображаются одни часы на прозрачном фоне.</sub></p>
+<p align="center"><sub>Three models shown for comparison. Your desktop displays one watch at a time.</sub></p>
 
-## Как это работает
+Hang a watch from the top of your screen and give it a swing. For a smaller footprint, switch to a transparent dial and drag it anywhere. Both modes show your Windows system time and stay above regular windows.
 
-Часы разворачиваются от верхнего края экрана и плавно затихают под собственным весом. Потяните корпус в сторону и отпустите, чтобы раскачать их. Если нужен только циферблат, переключитесь в минималистичный режим и перетащите его в любое место.
+## Quick start
 
-| Действие | Управление |
+1. [Download HangingDX.zip](https://github.com/ArteMyasnik/HangingDX-Releases/releases/latest/download/HangingDX.zip), choose **Extract All** and run `HangingDX.exe`. No installation required.
+2. Start with the **Rolex Datejust 41** and preview the entire collection without signing in.
+3. To unlock all 54 watches, sign in with Google or GitHub, or use an email code. After activation, the collection works offline in the same Windows profile.
+
+**Requirements** · Windows 11 x64 · Direct3D 11 with Shader Model 5.0<br>
+**App language** · Russian
+
+## Controls
+
+| Action | How |
 | --- | --- |
-| Примерить другую модель | Нажмите правой кнопкой на часы или значок в трее. Наведите мышь на бренд, затем на модель. Щелчок подтвердит выбор. |
-| Передвинуть крепление | Потяните верх ремешка вдоль края экрана или на соседний монитор. |
-| Повернуть корпус | Прокрутите колесо мыши над часами. |
-| Свернуть и раскрыть | Резко потяните нижний ремешок вниз и отпустите. Для возврата нажмите на оставшийся край ремешка. |
-| Изменить размер или режим | Откройте меню правой кнопкой мыши. |
+| Preview a watch | Right-click the watch or tray icon. Hover over a brand, then a model. Click to select it. |
+| Move the watch | Drag the upper strap along the top edge or onto another monitor. |
+| Swing or rotate | Pull the case sideways and release. Use the scroll wheel to rotate it. |
+| Fold and unfold | Tug the lower strap down and release. Click the exposed strap to bring the watch back. |
+| Resize or switch modes | Right-click the watch or tray icon. |
 
-Время и дата синхронизируются с Windows. Виджет остаётся поверх обычных окон. Отрисовка идёт на видеокарте и останавливается, пока часы свёрнуты.
-
-## Коллекция
-
-Шесть моделей из коллекции. Нажмите на изображение, чтобы рассмотреть циферблат крупнее. В меню **«Функции часов»** можно посмотреть показания и управлять механизмами выбранной модели.
+## Collection
 
 ### Rolex
 
 | Datejust 41 | Cosmograph Daytona · Panda |
 | :---: | :---: |
-| [![Синий Datejust 41 с браслетом Jubilee](media/datejust.png)](media/datejust.png) | [![Белый циферблат Daytona с тремя счётчиками](media/daytona.png)](media/daytona.png) |
-| Дата под увеличительной линзой | Хронограф на 12 часов и тахиметр |
+| [![Blue Datejust 41 on a Jubilee bracelet](media/datejust.png)](media/datejust.png) | [![White Daytona with three black subdials](media/daytona.png)](media/daytona.png) |
+| Magnified date window | 12-hour chronograph and tachymeter |
 
 ### Patek Philippe
 
 | Calatrava · Clous de Paris | Perpetual Calendar Chronograph · 5270P |
 | :---: | :---: |
-| [![Calatrava с малой секундной стрелкой](media/calatrava.png)](media/calatrava.png) | [![Зелёный 5270P с календарём и лунным диском](media/grand.png)](media/grand.png) |
-| Малая секундная стрелка на 6 часах | Вечный календарь, фазы Луны и хронограф |
+| [![Calatrava with a cream dial and brown strap](media/calatrava.png)](media/calatrava.png) | [![Green 5270P with a moon phase display](media/grand.png)](media/grand.png) |
+| Small seconds at 6 o’clock | Perpetual calendar, moon phases and chronograph |
 
 ### Omega
 
 | Speedmaster Moonwatch Professional | Seamaster Diver 300M |
 | :---: | :---: |
-| [![Чёрный циферблат Speedmaster Moonwatch](media/speedmaster.png)](media/speedmaster.png) | [![Синий Seamaster Diver с поворотным безелем](media/seamaster.png)](media/seamaster.png) |
-| Хронограф с отсчётом минут и часов | Дата на 6 часах и поворотный безель |
+| [![Black Speedmaster Moonwatch dial](media/speedmaster.png)](media/speedmaster.png) | [![Blue Seamaster Diver with a rotating bezel](media/seamaster.png)](media/seamaster.png) |
+| Chronograph with minute and hour counters | Date at 6 o’clock and a unidirectional bezel |
 
-**Попробуйте хронограф.** Выберите Daytona или Speedmaster и дождитесь, пока часы перестанут качаться. Нажмите верхнюю правую кнопку корпуса, чтобы начать замер. Нажмите ещё раз для остановки, затем нижнюю кнопку для сброса.
+**Try the chronograph.** Once the Daytona or Speedmaster stops swinging, click the upper pusher to start or stop the timer. Click the lower pusher to reset it.
 
-## Первый запуск
+---
 
-1. **[Скачайте HangingDX.zip](https://github.com/ArteMyasnik/HangingDX-Releases/releases/latest/download/HangingDX.zip)** и выберите «Извлечь все» в Проводнике. Установка и пароль не нужны.
-2. Прочитайте `Rules.txt` и запустите `HangingDX.exe`. Без регистрации доступны **Rolex Datejust 41** и предпросмотр всей коллекции.
-3. Чтобы открыть **все 54 модели**, войдите через Google, GitHub или подтвердите почту кодом. После активации часы работают офлайн в этом профиле Windows.
-
-Для запуска нужны Windows 11 x64 и видеокарта с Direct3D 11 и Shader Model 5.0. В разделе Releases выбирайте **HangingDX.zip**. В архивах Source code находятся только описание и иллюстрации.
-
-## Условия и данные
-
-Для личного некоммерческого использования. Делитесь ссылкой на эту страницу. Для передачи самого архива или приложения требуется письменное разрешение автора. При публичном показе укажите «Виджет часов HangingDX — 1MoonKn1ght2». Полные условия в Rules.txt.
-
-При активации Supabase Auth получает почту и данные выбранного способа входа. Адрес используется для активации и подсчёта подтверждённых адресов. Зашифрованные резервные копии регистраций в GitHub Actions хранятся до 30 дней. По вопросам удаления данных напишите [автору](https://t.me/moonkn1ght2).
-
-Проект не связан с производителями часов. Права на марки и дизайн часов принадлежат их правообладателям.
+Created by [1MoonKn1ght2](https://t.me/moonkn1ght2) · See `Rules.txt` in the ZIP for terms and privacy details.
